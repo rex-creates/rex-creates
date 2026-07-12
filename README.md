@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Raza Asghar 👋
 
-<!--
-**rex-creates/rex-creates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Back-end developer who enjoys building products that solve real problems.
 
-Here are some ideas to get you started:
+I work primarily with **Python**, **FastAPI**, **Django**, **JavaScript**, **ERPNext**, and **Shopify**, building scalable web applications, APIs, AI-powered tools, and workflow automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I build
+- AI-powered applications
+- REST APIs & backend services
+- ERPNext customizations & integrations
+- Shopify apps & automation
+- Internal tools that improve business workflows
+
+### 🛠️ Tech
+`Python` `FastAPI` `Django` `JavaScript` `ERPNext` `MySQL`
+`Docker` `Git` `GitHub` `Shopify` `REST APIs` `GCP`
+
+### 🌱 Currently
+- Exploring AI agents and LLM workflows
+- Building automation tools for e-commerce
+- Learning and shipping every day
+
+### 📫 Connect
+- GitHub: https://github.com/rex-creates
+- LinkedIn: https://www.linkedin.com/in/raza-asghar-95137a249
