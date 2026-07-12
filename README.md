@@ -19,7 +19,3 @@ I work primarily with **Python**, **FastAPI**, **Django**, **JavaScript**, **ERP
 - Exploring AI agents and LLM workflows
 - Building automation tools for e-commerce
 - Learning and shipping every day
-
-### 📫 Connect
-- GitHub: https://github.com/rex-creates
-- LinkedIn: https://www.linkedin.com/in/raza-asghar-95137a249
